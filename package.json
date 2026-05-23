@@ -1,0 +1,49 @@
+{
+  "name": "baoyaobug-nexus",
+  "version": "0.1.0",
+  "description": "Modern AI Agent Skills Collection - Zero Config, High Performance",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nexus dev",
+    "build": "nexus build",
+    "test": "nexus test",
+    "lint": "nexus lint",
+    "format": "nexus format",
+    "docs": "nexus docs",
+    "release": "nexus release"
+  },
+  "keywords": [
+    "ai-agent",
+    "skills",
+    "nexus",
+    "baoyu",
+    "claude",
+    "cursor",
+    "vscode"
+  ],
+  "author": "Baoyubug",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/baoyubug/baoyaobug-nexus.git"
+  },
+  "bugs": {
+    "url": "https://github.com/baoyubug/baoyaobug-nexus/issues"
+  },
+  "homepage": "https://github.com/baoyubug/baoyaobug-nexus#readme",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "dependencies": {
+    "@nexus/core": "^0.1.0",
+    "@nexus/sdk": "^0.1.0"
+  },
+  "devDependencies": {
+    "@nexus/cli": "^0.1.0",
+    "@nexus/dev-server": "^0.1.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
